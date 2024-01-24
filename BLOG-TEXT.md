@@ -48,13 +48,13 @@ Follow this link [https://techdocs.zebra.com/emdk-for-android/latest/samples/sig
 
 Tip: along the development stage, when your app is still in a debug flavor,
 * build your app as apk
-* locate the apk file and copy to the same folder as SigTools.jar
+* locate the apk file and copy it to the same folder as SigTools.jar
 * create a batch procedure that looks like this one
   
   
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/30b21f89-dfc0-40a9-8acd-0e95e4eb317d)
 * from Stagenow link the app-debug.crt file to the Caller Signature field
-
+* update the signature in Stagenow once you release your app signed with a production key
 
 
 
