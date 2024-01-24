@@ -22,6 +22,19 @@ A more thorough introduction to Zebra Workstation Connect (ZWC or WSC) is found 
 - https://www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf
 - https://www.zebra.com/content/dam/zebra_dam/en/video/web-production/zebra-devcon2023-video-website-emc-power-pos-and-workstations-with-workstation-connect-nicola-de-zolt-en-us.mp4
 
+## A high-level view of the Developer's perspective
+
+When you need to add WSC support to your app, you have to master the following architecture
+
+![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/dd76ce59-ada7-4088-a5b7-f4cac41a1de8)
+
+At a high level, these are the facts you need to know:
+* The WSC restrictions APIs are exposed to developers through a Zebra Value Added service (ZVA), utilizing the standard Android Interface Definition Language (AIDL).
+* Despite you, as a Developer knowing the specific WSC AIDL, it is not accessible out of the box.
+* An Administrator must permit you to access the ZVA by granting the appropriate permission. This happens through Stagenow and the Access Manager feature type.
+
+
+
 ## Sample project structure
 
 Here is how the sample project unfolds. For simplicity, it was kept at a bare minimum
