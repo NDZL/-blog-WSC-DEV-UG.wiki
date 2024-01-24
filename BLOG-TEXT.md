@@ -15,7 +15,7 @@ Title: "Streamlining Workstation Connect Configuration: A Step-by-Step Guide for
 ## Foreword
 This blog is an annex to the Zebra Workstation Connect User Guide for Developers (wsc-dev-ug.pdf) and is published at the following address https://developer.zebra.com/blog/streamlining-workstation-connect-configuration-step-step-guide-developers
 
-It aims at supporting developers with an annotated sample project that sits at https://github.com/xxxx/ABDC
+It aims to support developers with an annotated sample project that sits at https://github.com/xxxx/ABDC
 
 A more thorough introduction to Zebra Workstation Connect (ZWC or WSC) is found in the Zebra DevCon 2023 archive. For slides and videos, visit
 
@@ -24,9 +24,10 @@ A more thorough introduction to Zebra Workstation Connect (ZWC or WSC) is found 
 
 ## Sample Project structure
 
-Here is how to sample project unfolds.
-x
-s
-w
+Here is how to sample project unfolds. For simplicity, it was kept at a bare minimum
+
+![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/0280bb4f-a600-4c12-957c-110287e384b8)
+
+Two folders were specifically added: ```aidl``` and ```asset```.
 
 
