@@ -28,7 +28,7 @@ A more thorough introduction to Zebra Workstation Connect (ZWC or WSC) is found 
 
 When you need to add WSC support to your app, you have to master the following architecture
 
-![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/dd76ce59-ada7-4088-a5b7-f4cac41a1de8)
+![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/9544a294-cfe9-433f-8c33-8d9dfc326fe6)
 
 At a high level, these are the facts you need to know:
 * The WSC restrictions APIs are exposed to developers through a Zebra Value Added service (ZVA), utilizing the standard Android Interface Definition Language (AIDL).
