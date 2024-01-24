@@ -26,6 +26,19 @@ At a high level, these are the facts you need to know:
 * Once the circuit is closed (permission granted), your app can send WSC a configuration in the JSON format.
 
 
+## Setting up the Workstation Connect service
+
+* As the first step, install the ZWC driver found at [https://www.zebra.com/us/en/support-downloads/software/productivity-apps/workstation-connect.html](https://www.zebra.com/us/en/support-downloads/software/productivity-apps/workstation-connect.html).
+
+  Prefer the latest version, unless you have a specific version need.
+
+* Be mindful to check the OS version compatibility.
+
+  At the time of writing, this is where WSC is supported
+
+    
+![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/32dafe35-f58c-4b59-8fbb-31b6bec74475)
+
 
 ## Setting up Stagenow, Granting permission
 
@@ -55,7 +68,7 @@ Tip: along the development stage, when your app is still in a debug flavor,
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/30b21f89-dfc0-40a9-8acd-0e95e4eb317d)
 * from Stagenow link the app-debug.crt file to the Caller Signature field
 * update the signature in Stagenow once you release your app signed with a production key
-
+* be sure the app you are going to authorize is already installed
 
 
 ## Discovering WSC AIDL
