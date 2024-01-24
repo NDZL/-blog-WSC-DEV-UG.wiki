@@ -24,6 +24,7 @@ A more thorough introduction to Zebra Workstation Connect (ZWC or WSC) is found 
 
 
 
+
 ## A high-level view of the Developer's perspective
 
 When you need to add WSC support to your app, you have to master the following architecture
@@ -36,6 +37,27 @@ At a high level, these are the facts you need to know:
   * An Administrator must allow your app to access the ZVA by granting the appropriate permission. This happens through Stagenow and the Access Manager feature type.
 * Once the circuit is closed (permission granted), your app can send WSC a configuration in the JSON format.
 
+
+
+## Setting up Stagenow, Granting permission
+
+ABCD
+
+PEODEPO
+
+## Discovering WSC AIDL
+
+DJEIODJ
+
+DEJIODJ
+
+
+
+## Your first JSON Configuration
+
+edede
+
+deded
 
 
 ## Sample project structure
