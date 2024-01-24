@@ -40,7 +40,12 @@ The relevant fields are
 * **Service Access Action**: set it to _"Allow Caller to Call Service"_
 * **Service Identifier**: this is the ZVA service name you want to interface, so type in _"delegation-zebra-workstationconnect-api-access-configuration-service"_
 * **Caller Package Name**: this is your app's applicationId as found in the module Build.gradle file under the defaultConfig section; e.g. _"com.zebra.wsc-sample-app"_
+* **Caller Signature**: your app signature in DER format, provided in a *.CRT file. To get the certificate, see the next paragraph.
 
+### Extracting an app signature
+
+OEIJDOE
+DOEIJDOEIJD
 
 PEODEPO
 
