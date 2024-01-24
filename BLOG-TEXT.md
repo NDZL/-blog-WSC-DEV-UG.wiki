@@ -46,7 +46,7 @@ The relevant fields, to be filled in, are
 
 Follow this link [https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/](https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/) to get the basic instructions on how to extract the app signature.
 
-Tip: along the development stage, when you're app is still in the debug flavor,
+Tip: along the development stage, when your app is still in a debug flavor,
 * build your app as apk
 * locate the apk file and copy to the same folder as SigTools.jar
 * create a batch procedure that looks like this one
