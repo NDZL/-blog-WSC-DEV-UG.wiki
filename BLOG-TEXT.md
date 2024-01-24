@@ -33,7 +33,7 @@ When you need to add WSC support to your app, you have to master the following a
 At a high level, these are the facts you need to know:
 * The WSC restrictions APIs are exposed to developers through a Zebra Value Added service (ZVA), utilizing the standard Android Interface Definition Language (AIDL).
 * Despite being aware of the specific WSC AIDL, the service is not accessible out of the box.
- * An Administrator must permit you to access the ZVA by granting the appropriate permission. This happens through Stagenow and the Access Manager feature type.
+** An Administrator must permit you to access the ZVA by granting the appropriate permission. This happens through Stagenow and the Access Manager feature type.
 
 
 
