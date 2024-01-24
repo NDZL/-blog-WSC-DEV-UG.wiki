@@ -22,7 +22,7 @@ A more thorough introduction to Zebra Workstation Connect (ZWC or WSC) is found 
 - https://www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf
 - https://www.zebra.com/content/dam/zebra_dam/en/video/web-production/zebra-devcon2023-video-website-emc-power-pos-and-workstations-with-workstation-connect-nicola-de-zolt-en-us.mp4
 
-## Sample Project structure
+## Sample project structure
 
 Here is how the sample project unfolds. For simplicity, it was kept at a bare minimum
 
