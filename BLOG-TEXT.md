@@ -2,6 +2,14 @@
 WSC User Guide for Developers blog: notes on the attached sample code.
 
 
+* GITHUB: Today that code is published in a repo that I own. I’m going to adjust its applicationID and move it under the ZebraDev account.
+* ANNOTATIONS: Cleaning/Adding inline code annotations
+* ZVA INTERFACES: Remove any references to the legacy (com.zebra.workstationconnect.IZVAService) interface, if any. I think we want developers to use the latest (com.zebra.valueadd.IZVAService) interface, right?
+* APIs: Adding a richer .json configuration file, so more settings are included in the sample code. I think I counted 23 APIs offered to developers.
+* Wondering why we document shortcutImportFile API for developers since we are not sharing (as far as I know) the MC Tool needed to build the input string for it.
+
+
+
 Title: "Streamlining Workstation Connect Configuration: A Step-by-Step Guide for Developers"
 
 ## Foreword
