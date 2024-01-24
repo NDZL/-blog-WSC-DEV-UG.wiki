@@ -55,6 +55,8 @@ The relevant fields, to be filled in, are
 * **Caller Package Name**: this is your app's "**applicationId**" as found in the module Build.gradle file under the defaultConfig section; e.g. _"com.zebra.wsc-sample-app"_
 * **Caller Signature**: your app signature in DER format, provided in a *.CRT file. To get the certificate, see the next paragraph.
 
+Be sure the app you are going to authorize is already installed
+
 ### Extracting an app signature
 
 Follow this link [https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/](https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/) to get the basic instructions on how to extract the app signature.
@@ -68,7 +70,7 @@ Tip: along the development stage, when your app is still in a debug flavor,
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/30b21f89-dfc0-40a9-8acd-0e95e4eb317d)
 * from Stagenow link the app-debug.crt file to the Caller Signature field
 * update the signature in Stagenow once you release your app signed with a production key
-* be sure the app you are going to authorize is already installed
+
 
 
 ## Discovering WSC AIDL
