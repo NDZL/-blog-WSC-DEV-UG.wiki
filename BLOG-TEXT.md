@@ -37,7 +37,7 @@ At a high level, these are the facts you need to know:
   At the time of writing, this is where WSC is supported
 
     
-![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/32dafe35-f58c-4b59-8fbb-31b6bec74475)
+    ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/32dafe35-f58c-4b59-8fbb-31b6bec74475)
 
 
 ## Setting up Stagenow, Granting permission
