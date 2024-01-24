@@ -28,6 +28,6 @@ Here is how the sample project unfolds. For simplicity, it was kept at a bare mi
 
 ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/0280bb4f-a600-4c12-957c-110287e384b8)
 
-Two folders were specifically added: ```aidl``` and ```asset```, such folders are key to WSC interfacing and configuration. The next paragraphs show how.
+Two folders were specifically added, ```aidl``` and ```asset```: such folders are key to WSC interfacing and configuration. The next paragraphs show how.
 
 
