@@ -29,7 +29,18 @@ At a high level, these are the facts you need to know:
 
 ## Setting up Stagenow, Granting permission
 
-ABCD
+As mentioned earlier above, the Access Manager feature must be invoked to grant the needed permission to call a ZVA.
+
+It appears as follows
+
+![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/0437e8d9-e2f9-4c41-9353-823b40d2e6c4)
+
+The relevant fields are
+
+* **Service Access Action**: set it to _"Allow Caller to Call Service"_
+* **Service Identifier**: this is the ZVA service name you want to interface, so type in _"delegation-zebra-workstationconnect-api-access-configuration-service"_
+* **Caller Package Name**: this is your app's applicationId as found in the module Build.gradle file under the defaultConfig section; e.g. _"com.zebra.wsc-sample-app"_
+
 
 PEODEPO
 
