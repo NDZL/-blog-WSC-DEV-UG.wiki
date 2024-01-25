@@ -1,4 +1,4 @@
-Title: "Streamlining Workstation Connect Configuration: A Step-by-Step Guide for Developers"
+<br>  
 
 ## Foreword
 This blog is an annex to the Zebra Workstation Connect User Guide for Developers (wsc-dev-ug.pdf) and is published at the following address https://developer.zebra.com/blog/streamlining-workstation-connect-configuration-step-step-guide-developers
@@ -10,6 +10,11 @@ A more thorough introduction to Zebra Workstation Connect (ZWC or WSC) is found 
 - [https://www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf](https://www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf)
 - [https://www.zebra.com/content/dam/zebra_dam/en/video/web-production/zebra-devcon2023-video-website-emc-power-pos-and-workstations-with-workstation-connect-nicola-de-zolt-en-us.mp4](https://www.zebra.com/content/dam/zebra_dam/en/video/web-production/zebra-devcon2023-video-website-emc-power-pos-and-workstations-with-workstation-connect-nicola-de-zolt-en-us.mp4)
 
+<br>  
+
+<br>  
+
+<br>  
 
 
 
@@ -25,6 +30,12 @@ At a high level, these are the facts you need to know:
   * An Administrator must allow your app to access the ZVA by granting the appropriate permission. This happens through Stagenow and the Access Manager feature type.
 * Once the circuit is closed (permission granted), your app can send WSC a configuration in the JSON format.
 
+<br>  
+
+<br>  
+
+<br>  
+
 
 ## Setting up the Workstation Connect service
 
@@ -38,6 +49,16 @@ At a high level, these are the facts you need to know:
 
     
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/32dafe35-f58c-4b59-8fbb-31b6bec74475)
+
+
+</br>
+
+
+<br>  
+
+<br>  
+
+<br>  
 
 
 ## Setting up Stagenow, Granting permission
@@ -70,6 +91,12 @@ Tip: along the development stage, when your app is still in a debug flavor,
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/30b21f89-dfc0-40a9-8acd-0e95e4eb317d)
 * from Stagenow link the app-debug.crt file to the Caller Signature field
 * update the signature in Stagenow once you release your app signed with a production key
+
+<br>  
+
+<br>  
+
+<br>  
 
 
 
