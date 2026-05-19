@@ -123,9 +123,12 @@ To learn how SSM works with files, refer to [https://techdocs.zebra.com/ssm/1-1/
 <br> 
 
 ## A deep dive into all v7.1's configurable settings
-qwe
-qwe
-qwe
+Here is a sketch documenting the most relevant API sets that work with WSC
+
+<img width="900" height="518" alt="image" src="https://github.com/user-attachments/assets/fa2a41a5-bf4d-418b-b842-b36b2e7821f3" />
+
+
+
 
 <br> 
 
@@ -149,9 +152,23 @@ To dynamically manage the apps' shortcuts that appear on the secondary launcher,
 <br> 
 
 ## AI Skills for WSC
-sdf
-sdf
-sdf
+The goal here is to easily answer questions like
+- [GENERATE]
+  “How can I prevent end users from taking screenshots of the WSC launcher?” 
+- [TROUBLESHOOT]
+  “What’s wrong with this configuration, e.g., {“abc”:123}?” 
+- [AUDIT]
+  “Is the following configuration compliant with documentation?”
+
+A genAI agent can help you with this through _skills_
+
+### Understanding Skills
+AI skills are 
+- Modular, reusable capabilities, in the form of readable text
+- That define how an AI system performs specific tasks
+- It’s a source of truth for AI
+- Think as if skills were a subject’s cheat-sheet
+
 
 
 <br> 
