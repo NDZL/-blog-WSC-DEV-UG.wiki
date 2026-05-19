@@ -23,11 +23,15 @@ It aims to support developers with a few annotated sample projects
 
 ## Workstation Connect (WSC) pre-requisites
 
-At the time of writing, WSC 2.0 is publicly available. Such version is only supported on Android 11, on Zebra devices that have installed a minimum LifeGuard Update version (see next table)
+At the time of writing this blog's update (May 2026), WSC 7.1 is publicly available. Learn more about this latest version by reading its [Release Notes](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/release-notes/0001/release-notes-zebra-workstation-connect-7-1.pdf).
 
-<img width="965" height="225" alt="Image" src="https://github.com/user-attachments/assets/26a5799b-fa5d-4f6f-a906-43d5fc5f6aa9" />
+The list of supported models grew significantly since this first blog's issue in January 2024 and now includes
 
-Starred (*) models additionally require the Mobility DNA Enterprise License.
+<img width="679" height="489" alt="image" src="https://github.com/user-attachments/assets/ebdcac50-4c44-418b-961a-d58021d5372a" />
+
+Remember, however, that v7.1 is the last to support Android 13!
+
+Also, starred (*) models additionally require the Mobility DNA Enterprise License.
 
 Get the WSC launcher from [https://www.zebra.com/us/en/support-downloads/software/productivity-apps/workstation-connect.html ](https://www.zebra.com/us/en/support-downloads/software/productivity-apps/workstation-connect.html)
 
