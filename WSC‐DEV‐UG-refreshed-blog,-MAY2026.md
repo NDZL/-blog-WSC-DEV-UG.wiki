@@ -53,7 +53,7 @@ asd
 
 <br>
 
-## Programmatically configuring WSC
+## How WSC gets configured
 
 WSC gets configured using a JSON configuration file, which holds all the restrictions to be applied.
 
