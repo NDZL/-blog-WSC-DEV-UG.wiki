@@ -21,7 +21,7 @@ It aims to support developers with a few annotated sample projects
  
 <br>
 
-## Workstation Connect (WSC) pre-requisites
+## Workstation Connect (WSC) supported OS versions
 
 At the time of writing this blog's update (May 2026), WSC 7.1 is publicly available. Learn more about this latest version by reading its [Release Notes](https://www.zebra.com/content/dam/support-dam/en/documentation/unrestricted/release-notes/0001/release-notes-zebra-workstation-connect-7-1.pdf).
 
