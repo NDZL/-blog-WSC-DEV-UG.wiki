@@ -45,6 +45,14 @@ Get the WSC launcher from [https://www.zebra.com/us/en/support-downloads/softwar
 
 <br> 
 
+## An overview of all the WSC-related SDKs
+asd
+asd
+asd
+
+
+<br>
+
 ## Programmatically configuring WSC
 
 WSC gets configured using a JSON configuration file, which holds all the restrictions to be applied.
