@@ -16,12 +16,8 @@ It aims to support developers with a few annotated sample projects
 - [https://github.com/ZebraDevs/WSC-FLUTTER-SampleApp](https://github.com/ZebraDevs/WSC-FLUTTER-SampleApp) (Flutter, Dart/Java)
 
 
-=> MOVE NEXT PARAGRAPH TO THE FINAL REFERENCE PAGE
 
-A more thorough introduction to Zebra Workstation Connect (acronyms: ZWC or WSC) is found in the Zebra DevCon 2023 archive. For slides and videos, visit
 
-- [**SLIDES DECK**](https://www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf)
-- [**RECORDING**](https://www.zebra.com/content/dam/zebra_dam/en/video/web-production/zebra-devcon2023-video-website-emc-power-pos-and-workstations-with-workstation-connect-nicola-de-zolt-en-us.mp4)
  
 <br>
 
@@ -125,7 +121,16 @@ To dynamically manage the apps' shortcuts that appear on the secondary launcher,
 
 <br> 
 
- ## Techdocs Documentation and Roadmap
+## Large Screens recommendations and APIs
+
+A thorough introduction to Zebra Workstation Connect from an app development perspective is also found in the Zebra DevCon 2023 archive. For slides and videos, visit
+
+- [**SLIDES DECK**](https://www.zebra.com/content/dam/zebra_dam/en/presentation/customer-facing/zebra-devcon2023-presentation-customer-facing-workstation-connect-nicola-de-zolt-en-us.pdf)
+- [**RECORDING**](https://www.zebra.com/content/dam/zebra_dam/en/video/web-production/zebra-devcon2023-video-website-emc-power-pos-and-workstations-with-workstation-connect-nicola-de-zolt-en-us.mp4)
+
+
+
+## Techdocs Documentation and Roadmap
  
 - Workstation Connect is also documented here [https://techdocs.zebra.com/zwc/2-0/about/](https://techdocs.zebra.com/zwc/2-0/about/)
 
