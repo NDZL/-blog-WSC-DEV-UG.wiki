@@ -74,7 +74,7 @@ Developers have two options to transfer the configuration to WSC: via a Delegati
 
 <br> 
 
-   ### Using Delegation Scopes to configure WSC
+   ### Applying a configuration through the Delegation Scope path
 
 - The delegation scope to use is ```delegation-zebra-workstation connect-api-access-configuration-service```
 - Your Administrator needs to permit your application to call the service associated with that delegation scope. To do so, the following MX feature must be used, e.g. via Stagenow
@@ -108,7 +108,7 @@ On the coding side,
 
 <br> 
 
-### Using Secure Storage Manager (SSM) to configure WSC
+### Applying a configuration through the SSM path
 
 This method is described in the WSC Administrator's Guide, on page 46 [https://www.zebra.com/content/dam/zebra_new_ia/en-us/manuals/software/workstation-connect/wsc-ag-en.pdf](https://www.zebra.com/content/dam/zebra_new_ia/en-us/manuals/software/workstation-connect/wsc-ag-en.pdf)
 
