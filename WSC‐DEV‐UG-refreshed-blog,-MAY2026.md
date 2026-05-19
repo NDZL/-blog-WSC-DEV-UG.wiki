@@ -11,7 +11,7 @@
 This blog is an annex to the Zebra Workstation Connect [User Guide for Developers](https://docs.zebra.com/us/en/solutions/workstation-connect/zebra-workstation-connect-developer-guide/c-wsc-dev-guide.html) and the [Administrator Guide](https://docs.zebra.com/us/en/solutions/workstation-connect/zebra-workstation-connect-administrator-s-guide/c-wsc-admin-guide.html)
  
 It aims to support developers with a few annotated sample projects
-- [https://github.com/ZebraDevs/WSC-DEV-UG-SampleApp](https://github.com/ZebraDevs/WSC-DEV-UG-SampleApp) (Java)
+- [https://github.com/ZebraDevs/WSC-DEV-UG-SampleApp](https://github.com/ZebraDevs/WSC-DEV-UG-SampleApp) (Java `MAY 2026 UPDATED`)
 - [https://github.com/ZebraDevs/WSC-MAUI-SampleApp](https://github.com/ZebraDevs/WSC-MAUI-SampleApp) (.NET MAUI, C#)
 - [https://github.com/ZebraDevs/WSC-FLUTTER-SampleApp](https://github.com/ZebraDevs/WSC-FLUTTER-SampleApp) (Flutter, Dart/Java)
 
