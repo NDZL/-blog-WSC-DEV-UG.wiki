@@ -1,9 +1,17 @@
 
 ## Agenda
-- 1
-- 2
-- 3
-- ...
+- Introduction
+- Supported OS and available versions
+- An overview of all the WSC-related SDKs (and this blog's focus)
+- Understanding how WSC gets configured
+- How developers can apply configurations
+  - the Delegation Scope path
+  - the Secure Storage Manager path
+- A deep dive into all v7.1's configurable settings
+- A deep dive into WSC Desktop Shortcuts
+- AI Skills to streamline WSC configuration generation and auditing
+- Supporting developers to work with large screens
+- Zebra Techdocs documentation
 
 <br>  
 
