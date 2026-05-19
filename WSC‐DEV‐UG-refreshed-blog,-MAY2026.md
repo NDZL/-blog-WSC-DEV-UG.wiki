@@ -122,7 +122,14 @@ To learn how SSM works with files, refer to [https://techdocs.zebra.com/ssm/1-1/
 
 <br> 
 
-## Working with Desktop Shortcuts
+## A deep dive into all v7.1's configurable settings
+qwe
+qwe
+qwe
+
+<br> 
+
+## A deep dive into the Desktop Shortcuts
 
 To dynamically manage the apps' shortcuts that appear on the secondary launcher, do the following
 - manually create a set of shortcuts and export them by right-clicking the mouse on the launcher free space. Shortcuts get exported in the `/enterprise/usr/Export_Shortcuts_DATE-TIME.txt` file. The shortcuts are persisted as JSON values.
