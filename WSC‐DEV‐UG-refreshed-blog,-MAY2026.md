@@ -129,14 +129,12 @@ A thorough introduction to Zebra Workstation Connect from an app development per
 - [**RECORDING**](https://www.zebra.com/content/dam/zebra_dam/en/video/web-production/zebra-devcon2023-video-website-emc-power-pos-and-workstations-with-workstation-connect-nicola-de-zolt-en-us.mp4)
 
 
+<br> 
+
 
 ## Techdocs Documentation and Roadmap
  
 - Workstation Connect is also documented here [https://techdocs.zebra.com/zwc/2-0/about/](https://techdocs.zebra.com/zwc/2-0/about/)
 
-- A Developers’ User Guide will be published along with this blog
-
 - For Enterprise Browser APIs, refer to 
 [https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc ](https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc )
-
-- WSC v3 will be made available in March 2024 and support for Android 13 is added!
