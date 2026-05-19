@@ -148,6 +148,14 @@ To dynamically manage the apps' shortcuts that appear on the secondary launcher,
 
 <br> 
 
+## AI Skills for WSC
+sdf
+sdf
+sdf
+
+
+<br> 
+
 ## Large Screens recommendations and APIs
 
 A thorough introduction to Zebra Workstation Connect from an app development perspective is also found in the Zebra DevCon 2023 archive. For slides and videos, visit
