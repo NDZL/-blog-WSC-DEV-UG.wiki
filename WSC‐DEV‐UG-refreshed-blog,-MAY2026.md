@@ -165,6 +165,10 @@ To get such information, this is the workflow
                         "valueString": "[{\"addedDatetime\":1778345710000,\"appInfo\":{\"activityName\":\"com.zebra.licenseuiapp.ui.launch.LaunchActivity\",\"iconImageString\":null,\"imagePath\":null,\"packageName\":\"com.zebra.licenseuiapp\"},\"groupInfo\":null,\"id\":\"sc2026.05.07.17:35:10.a1b2c3\",\"modifiedDatetime\":0,\"shortcutInfo\":null,\"type\":\"application\"}]"
   ```
 
+### Escaping JSON
+The previous example shows that you need to embed a JSON structure into the main JSON configuration. To do that, you must _escape_ the inner JSON string. A way to easily achieve this is using online services such as [json-escape](https://www.freeformatter.com/json-escape.html)
+
+
 ### Working with files
 
 Preferably, work with public folders like `/data/local/tmp/`
