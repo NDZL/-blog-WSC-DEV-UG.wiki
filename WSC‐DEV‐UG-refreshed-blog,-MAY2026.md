@@ -46,9 +46,10 @@ Get the WSC launcher from [https://www.zebra.com/us/en/support-downloads/softwar
 <br> 
 
 ## An overview of all the WSC-related SDKs
-asd
-asd
-asd
+Here is a general diagram of the totality of WSC-related SDKs
+
+<img width="900" height="518" alt="image" src="https://github.com/user-attachments/assets/fa2a41a5-bf4d-418b-b842-b36b2e7821f3" />
+
 
 
 <br>
@@ -124,8 +125,6 @@ To learn how SSM works with files, refer to [https://techdocs.zebra.com/ssm/1-1/
 
 ## A deep dive into all v7.1's configurable settings
 Here is a sketch documenting the most relevant API sets that work with WSC
-
-<img width="900" height="518" alt="image" src="https://github.com/user-attachments/assets/fa2a41a5-bf4d-418b-b842-b36b2e7821f3" />
 
 
 
