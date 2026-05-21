@@ -1,5 +1,5 @@
 
-## Agenda
+## Table of content
 - Introduction
 - Supported OS and available versions
 - An overview of all the WSC-related SDKs (and this blog's focus)
@@ -15,7 +15,7 @@
 
 <br>  
 
-## Foreword
+## Introduction
 This blog is an annex to the Zebra Workstation Connect [User Guide for Developers](https://docs.zebra.com/us/en/solutions/workstation-connect/zebra-workstation-connect-developer-guide/c-wsc-dev-guide.html) and the [Administrator Guide](https://docs.zebra.com/us/en/solutions/workstation-connect/zebra-workstation-connect-administrator-s-guide/c-wsc-admin-guide.html)
  
 It aims to support developers with a few annotated sample projects
