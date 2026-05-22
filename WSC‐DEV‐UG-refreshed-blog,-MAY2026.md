@@ -94,7 +94,9 @@ Developers have two options to transfer the configuration to WSC: via a Delegati
 
 - The Caller Signature is your app's public signature. You can extract it e.g., with [https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/](https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/)
 
-Here is the syntax to use `java -jar SigTools.jar GetCert -INFORM APK -OUTFORM DER -IN app-debug.apk -OUTFILE app-debug.crt`
+Here is the syntax to use 
+
+`java -jar SigTools.jar GetCert -INFORM APK -OUTFORM DER -IN _app-debug.apk_ -OUTFILE appSignature.crt`
 
 Replace the _app-debug.apk_ with the actual APK name.
 
