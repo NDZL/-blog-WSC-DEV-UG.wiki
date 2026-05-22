@@ -89,7 +89,9 @@ Developers have two options to transfer the configuration to WSC: via a Delegati
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/b8ec45c2-c4a8-427f-b837-05d83178c3c8)
 
 - The Service Identifier is the delegation scope name as shared above
-- The Caller Package Name is your ```applicationID``` as it appears the in module's gradle.build file
+- The Caller Package Name is your ```applicationID``` as it appears the in module's `build.gradle` file. e.g.  
+<img width="332" height="23" alt="image" src="https://github.com/user-attachments/assets/6a28b935-0548-494d-834d-b637be6dc1ac" />
+
 - The Caller Signature is your app's public signature. You can extract it e.g. with [https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/](https://techdocs.zebra.com/emdk-for-android/latest/samples/sigtools/)
 
 
