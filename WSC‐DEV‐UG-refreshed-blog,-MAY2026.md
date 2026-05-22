@@ -143,8 +143,7 @@ To learn how SSM works with files, refer to [https://techdocs.zebra.com/ssm/1-1/
 <br> 
 
 ## A deep dive into all v7.1's configurable settings
-Here is a sketch documenting the most relevant API sets that work with WSC
-
+Here is the full list of the configurable settings
 
 
 ### 1. Top-level configurations
