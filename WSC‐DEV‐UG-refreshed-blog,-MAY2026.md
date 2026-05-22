@@ -318,7 +318,12 @@ Internal reference for Zebras
 - [wsc-json-skill-opus47-v1.2beta.md](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQAXY3KT6vbES6BMRPPoNhOLAdqL1s_iByJ3gr8TESoRXqQ?e=xQ0v9S)
 
 ### Putting skills to the test
-<img width="1845" height="888" alt="image" src="https://github.com/user-attachments/assets/de0b786d-e3dd-4cad-b47f-0880c6ec38aa" />
+
+|----------|----------|
+| - Open a new chat window and switch off the corporate connectors 
+-    Download a skill in your local folder, then drag and drop it to the chat |  <img width="684" height="367" alt="image" src="https://github.com/user-attachments/assets/08d32008-20f9-48bf-8dae-9aeb99f48494" /> |
+| Row 2    | Data B   |
+| Row 3    | Data C   |
 
 
 ### App links
