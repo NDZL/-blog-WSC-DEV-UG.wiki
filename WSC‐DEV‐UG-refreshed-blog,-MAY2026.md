@@ -96,7 +96,7 @@ Developers have two options to transfer the configuration to WSC: via a Delegati
 
 Here is the syntax to use 
 
-`java -jar SigTools.jar GetCert -INFORM APK -OUTFORM DER -IN _app-debug.apk_ -OUTFILE appSignature.crt`
+`java -jar SigTools.jar GetCert -INFORM APK -OUTFORM DER -IN app-debug.apk -OUTFILE appSignature.crt`
 
 Replace the _app-debug.apk_ with the actual APK name.
 
