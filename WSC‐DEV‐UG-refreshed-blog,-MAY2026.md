@@ -337,6 +337,20 @@ _“Using the attached SKILL, generate a WSC JSON configuration that prevents en
 
   <img width="807" height="568" alt="image" src="https://github.com/user-attachments/assets/036bb842-2e4d-4fbd-bb97-dc081a9305fd" />
 
+#### Auditing or troubleshooting existing configurations
+
+ 
+  <img width="751" height="442" alt="image" src="https://github.com/user-attachments/assets/09ccca56-56d3-49e6-83f3-315bbfbc5c35" />
+
+<br>
+
+  <img width="675" height="207" alt="image" src="https://github.com/user-attachments/assets/d7536f45-4bba-4e9e-81d7-55979ad7a720" />
+
+<br>
+
+  <img width="669" height="307" alt="image" src="https://github.com/user-attachments/assets/6ad9ce96-a0ac-4dc8-8b4b-7352b3217c9e" />
+
+
 
 ### App links
 Embedding an app link requires the app's package name and its main activity reference.
