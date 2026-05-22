@@ -46,7 +46,12 @@ Get the WSC launcher from [https://www.zebra.com/us/en/support-downloads/softwar
 <br> 
 
 ## An overview of all the WSC-related SDKs
-Here is a general diagram of the totality of WSC-related SDKs
+Here is a general diagram of all WSC-related SDKs.
+
+- This blog's focus is on the WSC Configuration (number 1 in the sketch)
+- For the QR Code generation (number 2), look here [https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp)
+- For the Zebra Pairing App APIs, the reference is [this blog post on the wireless connection workflow](https://developer.zebra.com/blog/zec500-series-enterprise-computer-developers-user-guide-sampleapp-wireless-connection-workflow)
+
 
 <img width="900" height="518" alt="image" src="https://github.com/user-attachments/assets/fa2a41a5-bf4d-418b-b842-b36b2e7821f3" />
 
@@ -56,7 +61,7 @@ Here is a general diagram of the totality of WSC-related SDKs
 
 ## How WSC gets configured
 
-WSC gets configured using a JSON configuration file, which holds all the restrictions to be applied.
+WSC is configured using a JSON configuration file that contains all the restrictions to be applied.
 
 This is an example of a JSON Configuration file
 
