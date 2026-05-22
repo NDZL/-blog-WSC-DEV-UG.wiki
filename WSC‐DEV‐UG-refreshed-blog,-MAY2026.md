@@ -83,6 +83,7 @@ Developers have two options to transfer the configuration to WSC: via a Delegati
 
    ### Applying a configuration through the Delegation Scope path
 
+#### THE ADMINSTRATOR LANE
 - The delegation scope to use is ```delegation-zebra-workstation connect-api-access-configuration-service```
 - Your Administrator needs to permit your application to call the service associated with that delegation scope. To do so, the following MX feature must be used, e.g. via Stagenow
 
@@ -101,7 +102,7 @@ Here is the syntax to use
 Replace the _app-debug.apk_ with the actual APK name.
 
 
-On the coding side, 
+#### THE DEVELOPER LANE 
 - add the following AIDL to your project, keeping the name and package name unchanged [(GitHub reference)](https://github.com/ZebraDevs/WSC-DEV-UG-SampleApp/blob/b307fcecfdc33f7beac68ff04cc5ee2a12bd1f97/app/src/main/aidl/com/zebra/valueadd/IZVAService.aidl#L8)
 
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/1210232c-48f6-44c7-8d9b-33dbda7e50a1)
