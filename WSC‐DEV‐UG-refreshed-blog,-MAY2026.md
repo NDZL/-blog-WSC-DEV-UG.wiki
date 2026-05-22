@@ -317,6 +317,10 @@ Internal reference for Zebras
 - [wsc-json-skill-gpt55-v.1beta.md​](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQBby_qHAamTT6qon3IBE_YEAYDC9Cxq2DclTsOwXxudrZU?e=w7W7Z8)
 - [wsc-json-skill-opus47-v1.2beta.md](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQAXY3KT6vbES6BMRPPoNhOLAdqL1s_iByJ3gr8TESoRXqQ?e=xQ0v9S)
 
+### Putting skills to the test
+<img width="1845" height="888" alt="image" src="https://github.com/user-attachments/assets/de0b786d-e3dd-4cad-b47f-0880c6ec38aa" />
+
+
 ### App links
 Embedding an app link requires the app's package name and its main activity reference.
 
