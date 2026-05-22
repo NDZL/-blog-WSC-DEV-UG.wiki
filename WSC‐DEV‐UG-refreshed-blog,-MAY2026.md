@@ -167,21 +167,6 @@ To dynamically manage an app shortcut that appears on the secondary launcher, do
 
       ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/06c56193-d071-4dda-9c6f-12adc55416ad)
 
-### App links
-Embedding an app link requires the app's package name and its main activity reference.
-
-To get such information, this is the workflow
-- List all the device's packages: `adb shell pm list packages > allPackages.txt`. The result is saved to a file.
-- Review the generated file, searching for the target app's package and take note of it. E.g. 'com.zebra.licenseuiapp'
-- Generate the _launch intent_ for that package name: `adb shell "cmd package resolve-activity --brief com.zebra.licenseuiapp | tail -n 1"`
-- Take note of the resulting string. e.g. `com.zebra.licenseuiapp/.ui.launch.LaunchActivity`
-- Use that string in the prompt.
-  `create a JSON configuration file [...]  that places a link to com.zebra.licenseuiapp/.ui.launch.LaunchActivity on the desktop`
-- GenAI and the skill will generate the proper restriction. i.e.
-  ```
-  "key": "shortcutImportFile",
-                        "valueString": "[{\"addedDatetime\":1778345710000,\"appInfo\":{\"activityName\":\"com.zebra.licenseuiapp.ui.launch.LaunchActivity\",\"iconImageString\":null,\"imagePath\":null,\"packageName\":\"com.zebra.licenseuiapp\"},\"groupInfo\":null,\"id\":\"sc2026.05.07.17:35:10.a1b2c3\",\"modifiedDatetime\":0,\"shortcutInfo\":null,\"type\":\"application\"}]"
-  ```
 
 ### Escaping JSON
 The previous example shows that you need to embed a JSON structure into the main JSON configuration. To do that, you must _escape_ the inner JSON string. A way to easily achieve this is using online services such as [json-escape](https://www.freeformatter.com/json-escape.html)
@@ -228,8 +213,22 @@ Internal reference for Zebras
 - [wsc-json-skill-gpt55-v.1beta.md​=](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQBby_qHAamTT6qon3IBE_YEAYDC9Cxq2DclTsOwXxudrZU?e=w7W7Z8)
 - [wsc-json-skill-opus47-v1.2beta.md](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQAXY3KT6vbES6BMRPPoNhOLAdqL1s_iByJ3gr8TESoRXqQ?e=xQ0v9S)
 
+### App links
+Embedding an app link requires the app's package name and its main activity reference.
 
-###
+To get such information, this is the workflow
+- List all the device's packages: `adb shell pm list packages > allPackages.txt`. The result is saved to a file.
+- Review the generated file, searching for the target app's package and take note of it. E.g. 'com.zebra.licenseuiapp'
+- Generate the _launch intent_ for that package name: `adb shell "cmd package resolve-activity --brief com.zebra.licenseuiapp | tail -n 1"`
+- Take note of the resulting string. e.g. `com.zebra.licenseuiapp/.ui.launch.LaunchActivity`
+- Use that string in the prompt.
+  `create a JSON configuration file [...]  that places a link to com.zebra.licenseuiapp/.ui.launch.LaunchActivity on the desktop`
+- GenAI and the skill will generate the proper restriction. i.e.
+  ```
+  "key": "shortcutImportFile",
+                        "valueString": "[{\"addedDatetime\":1778345710000,\"appInfo\":{\"activityName\":\"com.zebra.licenseuiapp.ui.launch.LaunchActivity\",\"iconImageString\":null,\"imagePath\":null,\"packageName\":\"com.zebra.licenseuiapp\"},\"groupInfo\":null,\"id\":\"sc2026.05.07.17:35:10.a1b2c3\",\"modifiedDatetime\":0,\"shortcutInfo\":null,\"type\":\"application\"}]"
+  ```
+
 
 
 <br> 
