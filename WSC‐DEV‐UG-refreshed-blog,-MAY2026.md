@@ -319,12 +319,15 @@ Internal reference for Zebras
 
 ### Putting skills to the test
 
-|----------|----------|
-| - Open a new chat window and switch off the corporate connectors 
--    Download a skill in your local folder, then drag and drop it to the chat |  <img width="684" height="367" alt="image" src="https://github.com/user-attachments/assets/08d32008-20f9-48bf-8dae-9aeb99f48494" /> |
-| Row 2    | Data B   |
-| Row 3    | Data C   |
+- Open a new chat window and switch off the corporate connectors 
+- Download a skill in your local folder, then drag and drop it to the chat 
 
+  <img width="684" height="367" alt="image" src="https://github.com/user-attachments/assets/08d32008-20f9-48bf-8dae-9aeb99f48494" /> 
+
+- Enter a prompt like this​
+_“Using the attached SKILL, generate a WSC JSON configuration that prevents end-users from taking screenshots and modifying the audio volume. Also, block any access to the apps menu.”​_
+
+  <img width="500" height="186" alt="image" src="https://github.com/user-attachments/assets/f9598967-4ff5-4000-b001-d153111e3e47" />
 
 ### App links
 Embedding an app link requires the app's package name and its main activity reference.
