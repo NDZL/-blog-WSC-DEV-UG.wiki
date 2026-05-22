@@ -105,7 +105,7 @@ Replace the _app-debug.apk_ with the actual APK name.
 #### THE DEVELOPER LANE 
 - add the following AIDL to your project, keeping the name and package name unchanged [(GitHub reference)](https://github.com/ZebraDevs/WSC-DEV-UG-SampleApp/blob/b307fcecfdc33f7beac68ff04cc5ee2a12bd1f97/app/src/main/aidl/com/zebra/valueadd/IZVAService.aidl#L8)
 
-    ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/1210232c-48f6-44c7-8d9b-33dbda7e50a1)
+    <img width="361" height="412" alt="image" src="https://github.com/user-attachments/assets/fdbb9496-d93d-4d38-9b2c-f11f29bc690d" />
 
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/6d5bbec9-6c4a-4f2e-8bc4-7b6be025e5af)
 
