@@ -50,7 +50,7 @@ Here is a general diagram of all WSC-related SDKs.
 
 - This blog's focus is on the WSC Configuration (number 1 in the sketch)
 - For the QR Code generation (number 2), look here [https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp](https://github.com/ZebraDevs/ZEC500-DEV-UG-SampleApp) and [this blog post on the wireless connection workflow](https://developer.zebra.com/blog/zec500-series-enterprise-computer-developers-user-guide-sampleapp-wireless-connection-workflow)
-- For the Zebra Pairing App APIs (number 3), the reference is 
+- For the Zebra Pairing App APIs (number 3), the reference is [ The ZEC500 Zebra Pairing App APIs](https://developer.zebra.com/blog/zec500-pairing-app-configuration-apis)
 - Number 4 is covered by [the ZWDS API Blog post](https://developer.zebra.com/blog/zec500-mastering-zebra-wireless-display-service-api)
 
 
