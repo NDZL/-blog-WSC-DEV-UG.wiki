@@ -385,7 +385,7 @@ A thorough introduction to Zebra Workstation Connect from an app development per
 
 ## Techdocs Documentation and Roadmap
  
-- Workstation Connect is also documented here [https://techdocs.zebra.com/zwc/2-0/about/](https://techdocs.zebra.com/zwc/2-0/about/)
+- Workstation Connect is also documented here [https://techdocs.zebra.com/zwc/latest/api/](https://techdocs.zebra.com/zwc/latest/api/)
 
 - For Enterprise Browser APIs, refer to 
 [https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc ](https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc )
