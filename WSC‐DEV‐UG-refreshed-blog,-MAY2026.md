@@ -210,7 +210,7 @@ Public/private workflow (valid while skill are _beta_)
 
 Internal reference for Zebras
 - [wsc-json-skill-v1.0beta.md​](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQAqKhCvE8pzSK5AVPL3PEvlAbpYlbjh62y-RjFp0q6pCxU?e=WcBv86)
-- [wsc-json-skill-gpt55-v.1beta.md​=](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQBby_qHAamTT6qon3IBE_YEAYDC9Cxq2DclTsOwXxudrZU?e=w7W7Z8)
+- [wsc-json-skill-gpt55-v.1beta.md​](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQBby_qHAamTT6qon3IBE_YEAYDC9Cxq2DclTsOwXxudrZU?e=w7W7Z8)
 - [wsc-json-skill-opus47-v1.2beta.md](https://zebra.sharepoint.com/:t:/s/TheZebraDeveloperExperience-CTO-VisionSDKDev/IQAXY3KT6vbES6BMRPPoNhOLAdqL1s_iByJ3gr8TESoRXqQ?e=xQ0v9S)
 
 ### App links
