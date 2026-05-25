@@ -298,6 +298,16 @@ Combined sample (one entry that launches Enterprise Browser maximized on dock an
 }
 ```
 
+Parameters explanation
+
+<img width="1023" height="234" alt="image" src="https://github.com/user-attachments/assets/b80dbcf4-e7d9-4bdb-9c59-359b9249d721" />
+
+<img width="828" height="102" alt="image" src="https://github.com/user-attachments/assets/5e3c5717-5676-495f-be26-c1b4c6a13733" />
+
+<img width="1011" height="249" alt="image" src="https://github.com/user-attachments/assets/b4f11356-3ea8-43c8-8001-bca65f163881" />
+
+
+
 #### 2.6 Default SIP — bundle key `DefaultSIP`
 
 | Restriction | Key | Key Type | Sample Value |
