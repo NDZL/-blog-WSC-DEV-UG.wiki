@@ -389,3 +389,6 @@ A thorough introduction to Zebra Workstation Connect from an app development per
 
 - For Enterprise Browser APIs, refer to 
 [https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc ](https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc )
+
+<sup><sub>v1.1</sub></sup>
+
