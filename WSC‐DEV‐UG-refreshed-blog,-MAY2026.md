@@ -226,6 +226,77 @@ This is a repeating group: one `appBehavior` entry per package the admin wants t
 | Device-user Access → Taskbar Icon | `accessibilityOptions.taskbarIcon` | `1`=Show, `2`=Hide | `"1"` |
 | Immersive-mode Taskbar (auto-hide) | `taskbarImmersiveMode` | `1`=Show, `2`=Hide | `"2"` |
 
+Since the Application Behavior menus are more complex than others, here is a sample reference for that
+
+Combined sample (one entry that launches Enterprise Browser maximized on dock and moves it back to the device on undock, with full user access):
+```json
+{
+    "kind": "androidenterprise#managedConfiguration",
+    "productId": "com.zebra.workstationconnect.release",
+    "managedProperty": [{
+        "key": "configAppBehavior",
+        "valueBundle": {
+            "managedProperty": [{
+                "key": "appCriteria",
+                "valueBundleArray": [{
+                    "managedProperty": [{
+                        "key": "autoMovePackagename",
+                        "valueString": "com.symbol.enterprisebrowser"
+                    }, {
+                        "key": "appBehaviorActivityname",
+                        "valueString": ""
+                    }, {
+                        "key": "dockingCondition",
+                        "valueBundle": {
+                            "managedProperty": [{
+                                "key": "dockingAction",
+                                "valueString": "2"
+                            }, {
+                                "key": "dockingWindowState",
+                                "valueString": "2"
+                            }]
+                        }
+                    }, {
+                        "key": "undockingCondition",
+                        "valueBundle": {
+                            "managedProperty": [{
+                                "key": "undockingAction",
+                                "valueString": "3"
+                            }]
+                        }
+                    }, {
+                        "key": "accessibilityOptions",
+                        "valueBundle": {
+                            "managedProperty": [{
+                                "key": "accessibilityAllApps",
+                                "valueString": "1"
+                            }, {
+                                "key": "accessibilityCreateShortcut",
+                                "valueString": "1"
+                            }, {
+                                "key": "accessibilityLaunchShortcut",
+                                "valueString": "1"
+                            }, {
+                                "key": "accessibilityTaskbarMoveToDesktop",
+                                "valueString": "1"
+                            }, {
+                                "key": "accessibilityTaskbarMoveToDevice",
+                                "valueString": "1"
+                            }, {
+                                "key": "taskbarIcon",
+                                "valueString": "1"
+                            }]
+                        }
+                    }, {
+                        "key": "taskbarImmersiveMode",
+                        "valueString": "2"
+                    }]
+                }]
+            }]
+        }
+    }]
+}
+```
 
 #### 2.6 Default SIP — bundle key `DefaultSIP`
 
