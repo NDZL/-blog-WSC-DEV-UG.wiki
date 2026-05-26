@@ -84,7 +84,7 @@ Developers have two options to transfer the configuration to WSC: via a Delegati
    ### Applying a configuration through the Delegation Scope path
 
 #### THE ADMINSTRATOR LANE
-- The delegation scope to use is ```delegation-zebra-workstation connect-api-access-configuration-service```
+- The delegation scope to use is ```delegation-zebra-workstationconnect-api-access-configuration-service```
 - Your Administrator needs to permit your application to call the service associated with that delegation scope. To do so, the following MX feature must be used, e.g. via Stagenow
 
     ![image](https://github.com/NDZL/-blog-WSC-DEV-UG/assets/11386676/b8ec45c2-c4a8-427f-b837-05d83178c3c8)
@@ -464,12 +464,12 @@ A thorough introduction to Zebra Workstation Connect from an app development per
 <br> 
 
 
-## Techdocs Documentation and Roadmap
+## Techdocs Documentation
  
 - Workstation Connect is also documented here [https://techdocs.zebra.com/zwc/latest/api/](https://techdocs.zebra.com/zwc/latest/api/)
 
 - For Enterprise Browser APIs, refer to 
 [https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc ](https://techdocs.zebra.com/enterprise-browser/latest/guide/zwc/#apisforzwc )
 
-<sup><sub>v1.1</sub></sup>
+<sup><sub>v1.1.2</sub></sup>
 
